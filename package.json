@@ -2,7 +2,7 @@
   "name": "releasenote",
   "displayName": "ReleaseNote - Changelog Generator from Git History",
   "description": "Generate categorized release notes from your git history locally in VS Code. Pro unlocks custom ranges and writing CHANGELOG.md.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
