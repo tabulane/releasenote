@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Minify bundled code and clarify commercial license terms.
+
 ## 1.0.1
 
 - Refresh the extension icon with a refined supersampled design.
