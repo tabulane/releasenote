@@ -45,12 +45,12 @@
       "properties": {
         "releasenote.purchaseUrl": {
           "type": "string",
-          "default": "",
+          "default": "https://tabulane.gumroad.com/l/releasenote-pro",
           "description": "URL of the Gumroad product page. Set this before publishing."
         },
         "releasenote.gumroadProductId": {
           "type": "string",
-          "default": "",
+          "default": "ZkBd02pEGTlmJc7iHK4GYw==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
         }
       }
