@@ -1,0 +1,47 @@
+# ReleaseNote — Changelog Generator from Git History for VS Code
+
+Turn your git history into release notes, without leaving the editor.
+Everything runs locally with your own `git` — no servers, no uploads.
+
+## Features
+
+- **Preview Release Notes (Since Last Tag)** — automatically finds the latest
+  tag and groups commits since then into Keep a Changelog sections
+  (Added / Changed / Fixed / …), with BREAKING changes flagged
+- Understands Conventional Commits (`feat:`, `fix(scope):`, `feat!:`)
+- **Preview Custom Range (Pro)** — pick any from/to refs (tags, branches, commits)
+- **Write to CHANGELOG.md (Pro)** — inserts the new section at the top of your
+  changelog, or creates the file with the standard header
+
+## Free vs Pro
+
+| Feature | Free | Pro |
+|---|:---:|:---:|
+| Preview notes since last tag | ✓ | ✓ |
+| Custom from/to range preview | — | ✓ |
+| Write into CHANGELOG.md | — | ✓ |
+
+Pro is a one-time purchase licence sold through Gumroad:
+<https://tabulane.gumroad.com/l/releasenote-pro>. Buy the licence there,
+then run **ReleaseNote: Activate License Key** and paste the key from your receipt.
+The Marketplace listing itself never asks for your legal name or address.
+
+## Commands
+
+- `ReleaseNote: Preview Release Notes (Since Last Tag)`
+- `ReleaseNote: Preview Custom Range (Pro)`
+- `ReleaseNote: Write to CHANGELOG.md (Pro)`
+- `ReleaseNote: Activate License Key`
+- `ReleaseNote: Show License Status`
+
+## Privacy
+
+- Git history is read locally; nothing is uploaded anywhere.
+- The only network request is license verification against Gumroad.
+- The license key is stored in VS Code **SecretStorage**.
+- Gumroad is the merchant of record; buyers see only the store/profile name
+  and a support email.
+
+## License
+
+MIT — see `LICENSE`.
