@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Accept Tabulane All-Access keys in addition to this product's own Gumroad keys.
+
 ## 1.0.2
 
 - Minify bundled code and clarify commercial license terms.

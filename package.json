@@ -2,7 +2,7 @@
   "name": "releasenote",
   "displayName": "ReleaseNote - Changelog Generator from Git History",
   "description": "Generate categorized release notes from your git history locally in VS Code. Pro unlocks custom ranges and writing CHANGELOG.md.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -16,11 +16,23 @@
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
-  "keywords": ["changelog", "release notes", "git", "conventional commits", "keep a changelog", "release"],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "changelog",
+    "release notes",
+    "git",
+    "conventional commits",
+    "keep a changelog",
+    "release"
+  ],
   "activationEvents": [],
   "main": "./dist/extension.js",
-  "galleryBanner": { "color": "#1E2433", "theme": "dark" },
+  "galleryBanner": {
+    "color": "#1E2433",
+    "theme": "dark"
+  },
   "scripts": {
     "vscode:prepublish": "npm run bundle",
     "compile": "tsc -p ./",
@@ -32,13 +44,34 @@
   },
   "contributes": {
     "commands": [
-      { "command": "releasenote.previewAuto", "title": "ReleaseNote: Preview Release Notes (Since Last Tag)" },
-      { "command": "releasenote.previewRange", "title": "ReleaseNote: Preview Custom Range (Pro)" },
-      { "command": "releasenote.writeChangelog", "title": "ReleaseNote: Write to CHANGELOG.md (Pro)" },
-      { "command": "releasenote.openPurchasePage", "title": "ReleaseNote: Buy Pro License" },
-      { "command": "releasenote.activateLicense", "title": "ReleaseNote: Activate License Key" },
-      { "command": "releasenote.deactivateLicense", "title": "ReleaseNote: Deactivate License Key" },
-      { "command": "releasenote.showLicenseStatus", "title": "ReleaseNote: Show License Status" }
+      {
+        "command": "releasenote.previewAuto",
+        "title": "ReleaseNote: Preview Release Notes (Since Last Tag)"
+      },
+      {
+        "command": "releasenote.previewRange",
+        "title": "ReleaseNote: Preview Custom Range (Pro)"
+      },
+      {
+        "command": "releasenote.writeChangelog",
+        "title": "ReleaseNote: Write to CHANGELOG.md (Pro)"
+      },
+      {
+        "command": "releasenote.openPurchasePage",
+        "title": "ReleaseNote: Buy Pro License"
+      },
+      {
+        "command": "releasenote.activateLicense",
+        "title": "ReleaseNote: Activate License Key"
+      },
+      {
+        "command": "releasenote.deactivateLicense",
+        "title": "ReleaseNote: Deactivate License Key"
+      },
+      {
+        "command": "releasenote.showLicenseStatus",
+        "title": "ReleaseNote: Show License Status"
+      }
     ],
     "configuration": {
       "title": "ReleaseNote",
@@ -52,6 +85,11 @@
           "type": "string",
           "default": "ZkBd02pEGTlmJc7iHK4GYw==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
+        },
+        "releasenote.allAccessProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
     }
