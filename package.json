@@ -88,7 +88,7 @@
         },
         "releasenote.allAccessProductId": {
           "type": "string",
-          "default": "",
+          "default": "GAvZUdcqLS-XBgHiMd9l8A==",
           "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
